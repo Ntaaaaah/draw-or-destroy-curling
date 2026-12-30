@@ -1,5 +1,9 @@
 # DRAW or DESTROY — 24 Ends, 6 Clubs, 384 Stones
 
+[![make.fun · best-curling-game-20261228-2125](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/Ntaaaaah/draw-or-destroy-curling/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/Ntaaaaah/draw-or-destroy-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+
 A full curling championship in one dilemma: **DRAW** to score and become the
 target, or **DESTROY** to shatter the rival stone — and watch your own stone
 shatter with it.
